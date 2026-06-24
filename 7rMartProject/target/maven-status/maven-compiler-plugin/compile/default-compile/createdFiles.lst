@@ -1,0 +1,13 @@
+pages\LoginPage.class
+utilities\ScreenshotUtility.class
+utilities\ExtendReportUtility.class
+utilities\FakerUtility.class
+utilities\ExcelUtility.class
+utilities\PageUtility.class
+pages\ManageContactPage.class
+pages\ManageFooterTextPage.class
+pages\LogoutPage.class
+constant\Constant.class
+pages\ManageNewsPage.class
+utilities\WaitUtility.class
+pages\AdminUsersPage.class

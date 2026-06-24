@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 47.416 s <<< FAILURE! - in TestSuite
+testscripts.ManageContactTest.manageContact  Time elapsed: 2.282 s  <<< FAILURE!
+java.lang.IllegalStateException: Cannot get a STRING value from a NUMERIC cell
+	at testscripts.ManageContactTest.manageContact(ManageContactTest.java:28)
+
+testscripts.ManageFooterTextTest.manageFooterText  Time elapsed: 2.426 s  <<< FAILURE!
+java.lang.IllegalStateException: Cannot get a STRING value from a NUMERIC cell
+	at testscripts.ManageFooterTextTest.manageFooterText(ManageFooterTextTest.java:28)
+

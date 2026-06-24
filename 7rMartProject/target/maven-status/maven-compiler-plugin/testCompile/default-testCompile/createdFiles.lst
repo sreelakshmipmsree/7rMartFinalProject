@@ -1,0 +1,9 @@
+testscripts\AdminUsersTest.class
+testscripts\LogoutTest.class
+testscripts\ManageFooterTextTest.class
+testscripts\ManageNewsTest.class
+testscripts\LoginTest.class
+testscripts\Base.class
+testscripts\ManageContactTest.class
+generatereport\Listeners.class
+retry\Retry.class

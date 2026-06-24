@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-22T19:55:43 IST" name="Suite" finished-at="2026-06-22T19:56:03 IST" duration-ms="19581">
+    <groups>
+    </groups>
+    <test started-at="2026-06-22T19:55:43 IST" name="EdgeTest" finished-at="2026-06-22T19:56:03 IST" duration-ms="19581">
+      <class name="testscripts.AdminUsersTest">
+        <test-method is-config="true" signature="initialisation(java.lang.String)[pri:0, instance:testscripts.AdminUsersTest@66ea810]" started-at="2026-06-22T19:55:43 IST" name="initialisation" finished-at="2026-06-22T19:55:53 IST" duration-ms="9920" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialisation -->
+        <test-method signature="verifyAdminUsers()[pri:0, instance:testscripts.AdminUsersTest@66ea810]" started-at="2026-06-22T19:55:53 IST" name="verifyAdminUsers" description="Verifying admin users page with adding valid data" finished-at="2026-06-22T19:56:03 IST" duration-ms="9461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminUsers -->
+      </class> <!-- testscripts.AdminUsersTest -->
+    </test> <!-- EdgeTest -->
+  </suite> <!-- Suite -->
+</testng-results>
