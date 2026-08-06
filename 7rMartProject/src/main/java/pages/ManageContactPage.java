@@ -7,7 +7,7 @@ import org.openqa.selenium.support.PageFactory;
 
 public class ManageContactPage {
 	
-	@FindBy(xpath="//a[contains(@href,'list-contact') and @class='small-box-footer']") WebElement managecontactinfo;
+	//@FindBy(xpath="//a[contains(@href,'list-contact') and @class='small-box-footer']") WebElement managecontactinfo;
 	@FindBy(xpath="//a[contains(@href,'edit=1') and @role='button']")WebElement actionbtn;
 	@FindBy(xpath="//textarea[@name='address']")WebElement address;
 	@FindBy(xpath="//textarea[@name='del_time']")WebElement deliverytime;
@@ -18,21 +18,26 @@ public class ManageContactPage {
 		this.driver=driver;
 		PageFactory.initElements(driver, this);
 	}
-	public void clickManageContactInfo() {
+	/*public ManageContactPage clickManageContactInfo() {
 		managecontactinfo.click();
-	}	
-	public void clickAction() {
+		return this;
+	}	*/
+	public ManageContactPage clickAction() {
 		actionbtn.click();
+		return this;
 	}
-	public void enterAddress(String addressline) {
+	public ManageContactPage enterAddress(String addressline) {
 		address.clear();
 		address.sendKeys(addressline);
+		return this;
 	}
-	public void enterDeliveryTime(String dlvrytime) {
+	public ManageContactPage enterDeliveryTime(String dlvrytime) {
 		deliverytime.clear();
 		deliverytime.sendKeys(dlvrytime);
+		return this;
 	}
-	public void clickUpdate() {
+	public ManageContactPage clickUpdate() {
 		update.click();
+		return this;
 	}
 }

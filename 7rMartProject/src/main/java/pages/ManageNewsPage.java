@@ -6,7 +6,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 public class ManageNewsPage {
-	@FindBy(xpath="//a[contains(@href,'list-news')]")WebElement moreinfonews;
+	//@FindBy(xpath="//a[contains(@href,'list-news')]")WebElement moreinfonews;
 	@FindBy(xpath="//a[@onclick='click_button(1)']")WebElement newbtn;
 	@FindBy(xpath="//textarea[@id='news']")WebElement textarea;
 	@FindBy(xpath="//button[@name='create']")WebElement savebtn;
@@ -19,17 +19,21 @@ public class ManageNewsPage {
 		PageFactory.initElements(driver, this);
 	}
 
-	public void moreInfoNews() {
-		moreinfonews.click();		
-	}
-	public void newButtonClick() {
+	/*public ManageNewsPage moreInfoNews() {
+		moreinfonews.click();
+		return this;		
+	}*/
+	public ManageNewsPage newButtonClick() {
 		newbtn.click();
+		return this;
 	}
-	public void textAreaContent(String textdata) {
+	public ManageNewsPage textAreaContent(String textdata) {
 		textarea.sendKeys("Lauched new event");
+		return this;
 	}
-	public void saveNewsbutton() {
+	public ManageNewsPage saveNewsbutton() {
 		savebtn.click();
+		return this;
 	}
 	
 	public boolean isAlertDisplayed() {

@@ -22,24 +22,29 @@ public class AdminUsersPage {
 		PageFactory.initElements(driver, this);
 	}
 
-	public void adminUsersInfo() {
+	/*public void adminUsersInfo() {
 		adminusersinfo.click();
-	}
-	public void clickNewBtn() {
+	}*/
+	public AdminUsersPage clickNewBtn() {
 		newbtn.click();
+		return this;
 	}
-	public void enterUsername(String user) {
+	public AdminUsersPage enterUsername(String user) {
 		username.sendKeys(user);
+		return this;
 	}
-	public void enterPassword(String pwd) {
+	public AdminUsersPage enterPassword(String pwd) {
 		password.sendKeys(pwd);
+		return this;
 	}
-	public void clickDropdown() {
+	public AdminUsersPage clickDropdown() {
 		PageUtility drop=new PageUtility();
 		drop.dropdownValue(usertype, "staff");
+		return this;
 	}
-	public void clickSaveBtn() {
+	public AdminUsersPage clickSaveBtn() {
 		savebtn.click();
+		return this;
 	}
 	
 	public boolean isAlertDisplayed() {

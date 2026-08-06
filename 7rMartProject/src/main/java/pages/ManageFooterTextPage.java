@@ -7,7 +7,7 @@ import org.openqa.selenium.support.PageFactory;
 
 public class ManageFooterTextPage {
 	
-	@FindBy(xpath="//a[contains(@href,'list-footertext') and @class='small-box-footer']")WebElement footertextinfo;
+	//@FindBy(xpath="//a[contains(@href,'list-footertext') and @class='small-box-footer']")WebElement footertextinfo;
 	@FindBy(xpath="//a[contains(@href,'edit=1') and @role='button']")WebElement firstactionbtn;
 	@FindBy(xpath="//textarea[@id='content']")WebElement address;
 	@FindBy(xpath="//input[@name='email']")WebElement email;
@@ -22,27 +22,33 @@ public class ManageFooterTextPage {
 		PageFactory.initElements(driver, this);
 	}
 	
-	public void manageFootertextInfo() {
+	/*public ManageFooterTextPage manageFootertextInfo() {
 		footertextinfo.click();
+		return this;
 		
-	}
-	public void clickFirstAction() {
+	}*/
+	public ManageFooterTextPage clickFirstAction() {
 		firstactionbtn.click();
+		return this;
 	}
-	public void enterAddress(String adressdata) {
+	public ManageFooterTextPage enterAddress(String adressdata) {
 		address.clear();
 		address.sendKeys(adressdata);
+		return this;
 	}  
-	public void enterEmail(String emaildata) {
+	public ManageFooterTextPage enterEmail(String emaildata) {
 		email.clear();
 		email.sendKeys(emaildata);
+		return this;
 	}
-	public void enterPhone(String phonenum) {
+	public ManageFooterTextPage enterPhone(String phonenum) {
 		phone.clear();
 		phone.sendKeys(phonenum);
+		return this;
 	}
-	public void updateButton() {
+	public ManageFooterTextPage updateButton() {
 		updatebtn.click();
+		return this;
 	}
 	public boolean isAlertDisplayed() {
 		return alertmsg.isDisplayed();

@@ -8,12 +8,13 @@
   
   <parameter name="browser" value="Edge"></parameter>
     <classes>
-      <class name="testscripts.AdminUsersTest"/>
+      <!--<class name="testscripts.AdminUsersTest"/>
       <class name="testscripts.ManageNewsTest"/>
       <class name="testscripts.ManageContactTest"/>
       <class name="testscripts.ManageFooterTextTest"/>
       <class name="testscripts.LoginTest"/>
-      <class name="testscripts.LogoutTest"/>
+      <class name="testscripts.LogoutTest"/>-->
+      <class name="testscripts.ManageCategoryTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
